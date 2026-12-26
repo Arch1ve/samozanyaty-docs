@@ -163,21 +163,32 @@ ST00012|Name=Иванов Иван Иванович|PersonalAcc=4081781009991000
 
 Инструменты: [акт](https://doksam.ru/akt/) (подтягивает данные из последнего счёта), [расписка о получении денег](https://doksam.ru/raspiska/).
 
-## Бесплатные инструменты
+## Бесплатные инструменты и справочник
 
-Всё на [doksam.ru](https://doksam.ru/) работает в браузере, без регистрации:
+Всё на [doksam.ru](https://doksam.ru/) работает в браузере, без регистрации ([полный справочник](https://doksam.ru/spravochnik/)):
 
 | Инструмент | Ссылка |
 |---|---|
 | Счёт на оплату с QR по ГОСТ | https://doksam.ru/schet/ |
 | Акт оказанных услуг | https://doksam.ru/akt/ |
 | Договор с самозанятым | https://doksam.ru/dogovor/ |
-| Расписка | https://doksam.ru/raspiska/ |
+| Расписка о получении денег | https://doksam.ru/raspiska/ |
 | Калькулятор налога НПД | https://doksam.ru/kalkulyator-npd/ |
-| Документы для дизайнера | https://doksam.ru/dlya-dizaynera/ |
-| Документы для репетитора | https://doksam.ru/dlya-repetitora/ |
-| Документы для программиста | https://doksam.ru/dlya-programmista/ |
-| Документы для маркетолога | https://doksam.ru/dlya-marketologa/ |
+| Справочник самозанятого (все материалы) | https://doksam.ru/spravochnik/ |
+
+### Образцы документов и инструкции (2026)
+
+- [Образец счёта на оплату от самозанятого для ООО и ИП](https://doksam.ru/obrazec-scheta-samozanyatogo/)
+- [Образец акта выполненных работ самозанятого](https://doksam.ru/obrazec-akta-samozanyatogo/)
+- [Образец договора ГПХ с самозанятым (422-ФЗ)](https://doksam.ru/obrazec-dogovora-samozanyatogo/)
+- [Как самозанятому выставить счёт ООО и ИП: пошаговая инструкция](https://doksam.ru/kak-vystavit-schet-ooo/)
+- [Лимит дохода 2,4 млн ₽, налоги 4% и 6% и вычет 10 000 ₽](https://doksam.ru/limit-dohoda-samozanyatogo/)
+- [QR-код для оплаты по ГОСТ Р 56042-2014 (ST00012)](https://doksam.ru/qr-kod-dlya-oplaty-gost/)
+
+### Подборки документов по профессиям
+
+- [Дизайнер](https://doksam.ru/dlya-dizaynera/) · [Репетитор](https://doksam.ru/dlya-repetitora/) · [Программист](https://doksam.ru/dlya-programmista/) · [Маркетолог](https://doksam.ru/dlya-marketologa/) · [Фотограф и видеограф](https://doksam.ru/dlya-fotografa/)
+- [Копирайтер и редактор](https://doksam.ru/dlya-kopiraytera/) · [SMM-специалист и таргетолог](https://doksam.ru/dlya-smm/) · [Психолог и коуч](https://doksam.ru/dlya-psihologa/) · [Мастер ремонта](https://doksam.ru/dlya-mastera-remonta/) · [Переводчик](https://doksam.ru/dlya-perevodchika/)
 
 ## Лицензия
 
