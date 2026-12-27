@@ -183,12 +183,9 @@ ST00012|Name=Иванов Иван Иванович|PersonalAcc=4081781009991000
 - [Образец договора ГПХ с самозанятым (422-ФЗ)](https://doksam.ru/obrazec-dogovora-samozanyatogo/)
 - [Как самозанятому выставить счёт ООО и ИП: пошаговая инструкция](https://doksam.ru/kak-vystavit-schet-ooo/)
 - [Лимит дохода 2,4 млн ₽, налоги 4% и 6% и вычет 10 000 ₽](https://doksam.ru/limit-dohoda-samozanyatogo/)
-- [QR-код для оплаты по ГОСТ Р 56042-2014 (ST00012)](https://doksam.ru/qr-kod-dlya-oplaty-gost/)
 
 ### Подборки документов по профессиям
 
-- [Дизайнер](https://doksam.ru/dlya-dizaynera/) · [Репетитор](https://doksam.ru/dlya-repetitora/) · [Программист](https://doksam.ru/dlya-programmista/) · [Маркетолог](https://doksam.ru/dlya-marketologa/) · [Фотограф и видеограф](https://doksam.ru/dlya-fotografa/)
-- [Копирайтер и редактор](https://doksam.ru/dlya-kopiraytera/) · [SMM-специалист и таргетолог](https://doksam.ru/dlya-smm/) · [Психолог и коуч](https://doksam.ru/dlya-psihologa/) · [Мастер ремонта](https://doksam.ru/dlya-mastera-remonta/) · [Переводчик](https://doksam.ru/dlya-perevodchika/)
 
 ## Лицензия
 
